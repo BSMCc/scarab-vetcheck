@@ -1,0 +1,9 @@
+node_modules/
+dist/
+artifacts/
+.tools/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
