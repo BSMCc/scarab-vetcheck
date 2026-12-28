@@ -1,0 +1,38 @@
+{
+  "name": "@liustack/modlens",
+  "version": "3.28.1",
+  "description": "Plug-in vision for text-only LLMs, powered by the free Antigravity CLI",
+  "engines": {
+    "node": ">=22.19"
+  },
+  "peerDependencies": null,
+  "dependencies": {
+    "undici": "^8.10.0",
+    "commander": "^13.1.0"
+  },
+  "keywords": [
+    "cli",
+    "vision",
+    "ocr",
+    "antigravity",
+    "agent-skill",
+    "claude-code",
+    "skill",
+    "image-to-text",
+    "multimodal",
+    "modlens"
+  ],
+  "homepage": "https://github.com/liustack/modlens#readme",
+  "repository": {
+    "url": "git+https://github.com/liustack/modlens.git",
+    "type": "git"
+  },
+  "license": "MIT",
+  "bin": {
+    "modlens": "dist/main.js"
+  },
+  "distTags": {
+    "latest": "3.28.1"
+  },
+  "latestTarball": "https://registry.npmjs.org/@liustack/modlens/-/modlens-3.28.1.tgz"
+}

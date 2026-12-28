@@ -1,0 +1,27 @@
+{
+  "name": "dsh-vision-tools",
+  "version": "0.1.2",
+  "description": "DeepSeek Harness 视觉能力全家桶：vision_understand 工具（OpenAI 兼容视觉 API，默认免费智谱 GLM-4.6V-Flash，限流自动降级 GLM-4V）+ 粘贴/拖拽/按钮三入口识图",
+  "engines": null,
+  "peerDependencies": null,
+  "dependencies": null,
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "vision",
+    "识图",
+    "视觉"
+  ],
+  "homepage": "https://github.com/moon09300731/dsh-vision-tools",
+  "repository": {
+    "type": "git",
+    "url": "git+github:moon09300731/dsh-vision-tools.git"
+  },
+  "license": "MIT",
+  "bin": null,
+  "distTags": {
+    "latest": "0.1.2"
+  },
+  "latestTarball": "https://registry.npmjs.org/dsh-vision-tools/-/dsh-vision-tools-0.1.2.tgz"
+}

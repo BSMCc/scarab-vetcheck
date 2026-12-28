@@ -1,0 +1,46 @@
+{
+  "name": "dsh-vision-router",
+  "version": "3.8.1",
+  "description": "Eyes for text-only DeepSeek Harness agents: built-in free vision chain + pixel-level tools. Remote vision providers, including the default free fallback, receive image content unless strict local-only use is configured.",
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0",
+    "node": ">=24.9.0"
+  },
+  "peerDependencies": {
+    "sharp": ">=0.35.3 <1",
+    "@deepseek-ai/dsh-llm-deepseek": ">=0.2.1-rc.5 <0.3.1-0 || >=0.4.0-alpha.1 <0.4.1-0"
+  },
+  "dependencies": {
+    "zod": "^4.6.6",
+    "semver": "7.8.6",
+    "undici": "^7.30.1",
+    "puppeteer-core": "^25.19.0",
+    "@visioncortex/vtracer": "1.0.0-alpha.4",
+    "@deepseek-ai/schemastery": ">=3.18.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "vision",
+    "vision-tools",
+    "multimodal",
+    "openrouter",
+    "image",
+    "ocr",
+    "screenshot",
+    "plugin"
+  ],
+  "homepage": "https://github.com/ysr666/dsh-vision-router",
+  "repository": {
+    "url": "git+https://github.com/ysr666/dsh-vision-router.git",
+    "type": "git"
+  },
+  "license": "SEE LICENSE IN LICENSES.md",
+  "bin": {
+    "dsh-vision-router": "lib/repair-cli.js"
+  },
+  "distTags": {
+    "latest": "3.8.1"
+  },
+  "latestTarball": "https://registry.npmjs.org/dsh-vision-router/-/dsh-vision-router-3.8.1.tgz"
+}
